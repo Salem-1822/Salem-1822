@@ -81,6 +81,24 @@ I'm a Full-Stack Web Developer interested in building modern and functional web 
       </a>
     </td>
     <td width="50%" valign="top">
+      <h3>Personal Portfolio</h3>
+      <p>A modern, responsive personal portfolio website showcasing my projects, technical skills, experience, and contact information.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-555555?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      </p>
+      <a href="https://github.com/Salem-1822/YOUR-REPO-NAME">
+        <img src="https://img.shields.io/badge/View%20Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Repository" />
+      </a>
+      &nbsp;
+      <a href="https://salem-dynamic-portfolio.vercel.app/">
+        <img src="https://img.shields.io/badge/Live%20Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+      </a>
+    </td>
+  </tr>
+    <td width="50%" valign="top">
       <h3>School Management</h3>
       <p>A school management project with a Laravel backend and React frontend, designed to practice full-stack development, authentication, and frontend/backend integration.</p>
       <p>
