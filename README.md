@@ -82,14 +82,14 @@ I'm a Full-Stack Web Developer interested in building modern and functional web 
     </td>
     <td width="50%" valign="top">
       <h3>Personal Portfolio</h3>
-      <p>A modern, responsive personal portfolio website showcasing my projects, technical skills, experience, and contact information.</p>
+      <p>A dynamic full-stack personal portfolio featuring interactive 3D animations, dark/light themes, an AI assistant widget, and a project showcase.</p>
       <p>
-        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Next.js-555555?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-555555?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-555555?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Prisma-555555?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
       </p>
-      <a href="https://github.com/Salem-1822/YOUR-REPO-NAME">
+      <a href="https://github.com/Salem-1822/salem-dynamic-portfolio">
         <img src="https://img.shields.io/badge/View%20Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Repository" />
       </a>
       &nbsp;
