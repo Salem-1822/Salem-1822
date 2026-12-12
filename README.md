@@ -79,6 +79,10 @@ I'm a Full-Stack Web Developer interested in building modern and functional web 
       <a href="https://github.com/Salem-1822/HotelBooking">
         <img src="https://img.shields.io/badge/View%20Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="HotelBooking Repository" />
       </a>
+      &nbsp;
+      <a href="https://hotelbooking.wasmer.app">
+        <img src="https://img.shields.io/badge/Live%20Demo-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="HotelBooking Live Demo" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <h3>Personal Portfolio</h3>
